@@ -134,7 +134,7 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #dea584; 
-  width: 30.937%;
+  width: 30.940%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
   width: 20.035%;
@@ -179,7 +179,7 @@ div.ellipsis {
   width: 0.399%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 0.369%;
+  width: 0.368%;
 " class="progress-item"></span><span style="
   background-color: #DA3434; 
   width: 0.259%;
@@ -255,7 +255,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">20.04%</span>
+  <span class="percent">20.03%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
